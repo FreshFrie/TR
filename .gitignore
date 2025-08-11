@@ -1,0 +1,40 @@
+# Test files
+test_*.py
+validate_*.py
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+.coverage
+.pytest_cache/
+
+# Generated results and outputs
+results/
+logs/
+*.log
+results/*.csv
+results/*.parquet
+
+# Old/deprecated directories
+blackbox_config_old/
+src/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+
+# Database files (but keep schema)
+*.db
+*.sqlite
